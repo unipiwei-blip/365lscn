@@ -262,6 +262,11 @@ body::after{
 .article-body li{font-size:15.5px;line-height:2;color:#2b3d5c;text-align:left}
 .article-body li::before{content:"◆";color:var(--gold);font-size:10px;margin-right:8px;vertical-align:2px}
 .article-quote{margin:28px auto;padding:20px 26px;border-radius:18px;background:linear-gradient(105deg,rgba(26,107,255,.07),rgba(239,58,53,.06));border:1px solid var(--line);font-size:15px;line-height:2;color:var(--ink-2);text-align:left;text-indent:0;max-width:760px}
+/* 文章内数据展示块：居左、缩进与正文一致 */
+.article-data{margin:26px auto;padding:22px 26px;border-radius:18px;background:rgba(255,255,255,.82);border:1px solid var(--line);max-width:760px;text-align:left}
+.article-data .data-value{font-size:34px;font-weight:900;color:var(--blue-deep);line-height:1.25;letter-spacing:.01em;text-align:left}
+.article-data .data-label{margin-top:6px;font-size:15px;font-weight:800;color:var(--ink);text-align:left}
+.article-data .data-note{margin-top:10px;font-size:14px;line-height:1.95;color:var(--muted);text-align:left;text-indent:0}
 .related{text-align:left}
 .related h4,.related a{text-align:left}
 .article-figure{margin:0 auto 30px;max-width:820px;text-align:center}
